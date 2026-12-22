@@ -8,11 +8,11 @@ packages:
 # Versions of the third-party packages the docs examples (examples/docs/*)
 # share. Dependabot bumps these entries; see .github/dependabot.yml.
 catalog:
-  "@arizeai/openinference-instrumentation-openai": ^4.4.0
-  "@types/node": ^26.6.6
-  openai: ^7.30.1
-  tsx: ^4.23.15
-  typescript: ^7.0.2
+  "@arizeai/openinference-instrumentation-openai": ^4.7.3
+  "@types/node": ^26.6.12
+  openai: ^7.80.0
+  tsx: ^4.23.16
+  typescript: ^7.1.2
 
 minimumReleaseAge: 2880
 minimumReleaseAgeExclude:
